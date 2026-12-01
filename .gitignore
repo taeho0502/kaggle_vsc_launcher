@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+kaggle.json
+.DS_Store
+func_test.ipynb
+.kaggle_vsc/
