@@ -5,3 +5,4 @@ kaggle.json
 .DS_Store
 func_test.ipynb
 .kaggle_vsc/
+.vscode
